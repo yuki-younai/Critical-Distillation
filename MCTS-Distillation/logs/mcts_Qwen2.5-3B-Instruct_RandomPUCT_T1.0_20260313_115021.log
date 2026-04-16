@@ -1,0 +1,697 @@
+INFO 03-13 11:50:53 [__init__.py:239] Automatically detected platform cuda.
+`torch_dtype` is deprecated! Use `dtype` instead!
+[+] 加载了 1 个任务
+
+Model: vllm/deepseek/deepseek-v3.2-exp
+Tasks: 4 ~ 4
+MCTS: 50 simulations, 5 actions/expansion
+Strategy: random_puct (c_puct=1.414)
+Selection temperature: 1.0
+Global selection temperature: 1.0
+--------------------------------------------------
+[*] Initializing model...
+INFO 03-13 11:51:29 [config.py:717] This model supports multiple tasks: {'generate', 'classify', 'embed', 'reward', 'score'}. Defaulting to 'generate'.
+INFO 03-13 11:51:29 [config.py:2003] Chunked prefill is enabled with max_num_batched_tokens=16384.
+INFO 03-13 11:51:31 [core.py:58] Initializing a V1 LLM engine (v0.8.5.post1) with config: model='/data/szs/share/Qwen2.5-3B-Instruct', speculative_config=None, tokenizer='/data/szs/share/Qwen2.5-3B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=None, served_model_name=/data/szs/share/Qwen2.5-3B-Instruct, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"level":3,"custom_ops":["none"],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output"],"use_inductor":true,"compile_sizes":[],"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[512,504,496,488,480,472,464,456,448,440,432,424,416,408,400,392,384,376,368,360,352,344,336,328,320,312,304,296,288,280,272,264,256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"max_capture_size":512}
+WARNING 03-13 11:51:32 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7fb6f0c9f880>
+INFO 03-13 11:51:33 [parallel_state.py:1004] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0
+INFO 03-13 11:51:33 [cuda.py:221] Using Flash Attention backend on V1 engine.
+WARNING 03-13 11:51:33 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+INFO 03-13 11:51:33 [gpu_model_runner.py:1329] Starting to load model /data/szs/share/Qwen2.5-3B-Instruct...
+Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  50% Completed | 1/2 [00:10<00:10, 10.77s/it]
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:17<00:00,  8.10s/it]
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:17<00:00,  8.50s/it]
+
+INFO 03-13 11:51:50 [loader.py:458] Loading weights took 17.07 seconds
+INFO 03-13 11:51:51 [gpu_model_runner.py:1347] Model loading took 5.7916 GiB and 17.589525 seconds
+INFO 03-13 11:52:04 [backends.py:420] Using cache directory: /root/.cache/vllm/torch_compile_cache/b5dc6bf443/rank_0_0 for vLLM's torch.compile
+INFO 03-13 11:52:04 [backends.py:430] Dynamo bytecode transform time: 13.56 s
+INFO 03-13 11:52:10 [backends.py:118] Directly load the compiled graph(s) for shape None from the cache, took 5.225 s
+INFO 03-13 11:52:11 [monitor.py:33] torch.compile takes 13.56 s in total
+INFO 03-13 11:52:12 [kv_cache_utils.py:634] GPU KV cache size: 1,491,152 tokens
+INFO 03-13 11:52:12 [kv_cache_utils.py:637] Maximum concurrency for 8,192 tokens per request: 182.03x
+INFO 03-13 11:52:32 [gpu_model_runner.py:1686] Graph capturing finished in 20 secs, took 0.56 GiB
+INFO 03-13 11:52:32 [core.py:159] init engine (profile, create kv cache, warmup model) took 41.16 seconds
+INFO 03-13 11:52:32 [core_client.py:439] Core engine process 0 ready.
+[2026-03-13 11:52:33] INFO modeling.py:987: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+[VLLMModel] Initialized successfully with 1 GPUs
+[+] Model ready
+[*] Initializing environment...
+[+] Environment ready
+[+] Selection strategy: RandomPUCTSelection
+
+[*] Running MCTS searches...
+  [SFT] Extracted trajectory with 17 steps, initial_messages has 3 messages
+
+[Task 4: look_at_obj_in_light-AlarmClock-None-DeskLamp-305_trial_T201...]
+Initial obs: You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a laundryhamper 1, and ...
+SFT trajectory: 17 steps
+SFT initial_messages: 3 messages
+--------------------------------------------------
+[*] Building tree from SFT trajectory (17 steps)
+  Computing LLM probabilities for each SFT action...
+  Total SFT branch budget: 30.0 (will be allocated based on entropy)
+  Non-SFT nodes will use base_expansion_budget=3 with entropy adaptation
+[VLLMModel] Loading transformers model for logprob computation...
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:10<00:10, 10.76s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:16<00:00,  7.94s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:16<00:00,  8.36s/it]
+[VLLMModel] Transformers model loaded
+    Step 0: log_prob=-1.3856, entropy=0.5792, prior=0.6026
+    Step 1: log_prob=-1.4580, entropy=0.6949, prior=0.5730
+    Step 2: log_prob=-1.7371, entropy=0.7797, prior=0.5075
+    Step 3: log_prob=-0.4678, entropy=0.3802, prior=0.8272
+    Step 4: log_prob=-1.6034, entropy=1.2590, prior=0.5472
+    Step 5: log_prob=-0.8742, entropy=0.8254, prior=0.6737
+    Step 6: log_prob=-0.8123, entropy=0.8045, prior=0.7143
+    Step 7: log_prob=-0.8217, entropy=0.6314, prior=0.7294
+    Step 8: log_prob=-0.7223, entropy=0.7832, prior=0.7504
+    Step 9: log_prob=-0.9816, entropy=0.5333, prior=0.6475
+    Step 10: log_prob=-0.4225, entropy=0.4242, prior=0.8308
+    Step 11: log_prob=-0.2295, entropy=0.3116, prior=0.9033
+    Step 12: log_prob=-0.1830, entropy=0.2975, prior=0.9242
+    Step 13: log_prob=-0.0643, entropy=0.1278, prior=0.9719
+    Step 14: log_prob=-0.2459, entropy=0.2813, prior=0.8986
+    Step 15: log_prob=-0.6096, entropy=0.6842, prior=0.7739
+    Step 16: log_prob=-1.0509, entropy=1.0595, prior=0.6511
+  Branch budget allocation (based on entropy):
+    Step 0: entropy=0.5792, budget=1.66
+    Step 1: entropy=0.6949, budget=1.99
+    Step 2: entropy=0.7797, budget=2.24
+    Step 3: entropy=0.3802, budget=1.09
+    Step 4: entropy=1.2590, budget=3.61
+    Step 5: entropy=0.8254, budget=2.37
+    Step 6: entropy=0.8045, budget=2.31
+    Step 7: entropy=0.6314, budget=1.81
+    Step 8: entropy=0.7832, budget=2.25
+    Step 9: entropy=0.5333, budget=1.53
+    Step 10: entropy=0.4242, budget=1.22
+    Step 11: entropy=0.3116, budget=1.00
+    Step 12: entropy=0.2975, budget=1.00
+    Step 13: entropy=0.1278, budget=1.00
+    Step 14: entropy=0.2813, budget=1.00
+    Step 15: entropy=0.6842, budget=1.96
+    Step 16: entropy=1.0595, budget=3.04
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+    Step 0: log_prob=-1.3856, entropy=0.5792, prior=0.6026
+  [WARNING] Step 1: Observation mismatch!
+    SFT obs (first 100 chars): On the dresser 1, you see a desklamp 1, a mug 3, and a pencil 1.
+    Actual obs (first 100 chars): On the dresser 1, you see a desklamp 1, a mug 3, and a pencil 1.
+AVAILABLE ACTIONS: examine dresser 
+    -> Content difference detected!
+  Step 1: action='go to dresser 1...', reward=0.00, done=False, log_prob=-1.3856, entropy=0.5792, prior=0.6026
+    Step 1: log_prob=-1.1598, entropy=0.7665, prior=0.6421
+  [WARNING] Step 2: Observation mismatch!
+    SFT obs (first 100 chars): You turn on the desklamp 1.
+    Actual obs (first 100 chars): You turn on the desklamp 1.
+AVAILABLE ACTIONS: examine dresser 1,go to bed 1,go to desk 1,go to draw
+    -> Content difference detected!
+  Step 2: action='use desklamp 1...', reward=0.00, done=False, log_prob=-1.1598, entropy=0.7665, prior=0.6421
+    Step 2: log_prob=-1.7446, entropy=0.7739, prior=0.5060
+  [WARNING] Step 3: Observation mismatch!
+    SFT obs (first 100 chars): On the shelf 1, you see a alarmclock 1, a cellphone 2, and a cellphone 1.
+    Actual obs (first 100 chars): On the shelf 1, you see a alarmclock 1, a cellphone 2, and a cellphone 1.
+AVAILABLE ACTIONS: examine
+    -> Content difference detected!
+  Step 3: action='go to shelf 1...', reward=0.00, done=False, log_prob=-1.7446, entropy=0.7739, prior=0.5060
+    Step 3: log_prob=-0.4897, entropy=0.4295, prior=0.8199
+  [WARNING] Step 4: Observation mismatch!
+    SFT obs (first 100 chars): Nothing happens.
+    Actual obs (first 100 chars): Nothing happens.
+AVAILABLE ACTIONS: examine shelf 1,go to bed 1,go to desk 1,go to drawer 1,go to dr
+    -> Content difference detected!
+  Step 4: action='use desklamp 1...', reward=0.00, done=False, log_prob=-0.4897, entropy=0.4295, prior=0.8199
+    Step 4: log_prob=-1.6867, entropy=1.2044, prior=0.5303
+  [WARNING] Step 5: Observation mismatch!
+    SFT obs (first 100 chars): Nothing happens.
+    Actual obs (first 100 chars): Nothing happens.
+AVAILABLE ACTIONS: examine shelf 1,go to bed 1,go to desk 1,go to drawer 1,go to dr
+    -> Content difference detected!
+  Step 5: action='use cellphone 1...', reward=0.00, done=False, log_prob=-1.6867, entropy=1.2044, prior=0.5303
+    Step 5: log_prob=-0.7254, entropy=0.7346, prior=0.7205
+  [WARNING] Step 6: Observation mismatch!
+    SFT obs (first 100 chars): Nothing happens.
+    Actual obs (first 100 chars): Nothing happens.
+AVAILABLE ACTIONS: examine shelf 1,go to bed 1,go to desk 1,go to drawer 1,go to dr
+    -> Content difference detected!
+  Step 6: action='use cellphone 2...', reward=0.00, done=False, log_prob=-0.7254, entropy=0.7346, prior=0.7205
+    Step 6: log_prob=-0.7758, entropy=0.7457, prior=0.7252
+  [WARNING] Step 7: Observation mismatch!
+    SFT obs (first 100 chars): On the desk 1, you see a alarmclock 3, a alarmclock 2, a book 1, a bowl 1, a creditcard 1, a mug 2, 
+    Actual obs (first 100 chars): On the desk 1, you see a alarmclock 3, a alarmclock 2, a book 1, a bowl 1, a creditcard 1, a mug 2, 
+    -> Content difference detected!
+  Step 7: action='go to desk 1...', reward=0.00, done=False, log_prob=-0.7758, entropy=0.7457, prior=0.7252
+    Step 7: log_prob=-0.8019, entropy=0.6573, prior=0.7350
+  [WARNING] Step 8: Observation mismatch!
+    SFT obs (first 100 chars): You pick up the alarmclock 2 from the desk 1.
+    Actual obs (first 100 chars): You pick up the alarmclock 2 from the desk 1.
+AVAILABLE ACTIONS: examine alarmclock 2,examine desk 1
+    -> Content difference detected!
+  Step 8: action='take alarmclock 2 from desk 1...', reward=0.00, done=False, log_prob=-0.8019, entropy=0.6573, prior=0.7350
+    Step 8: log_prob=-0.6383, entropy=0.7777, prior=0.7758
+  [WARNING] Step 9: Observation mismatch!
+    SFT obs (first 100 chars): The drawer 1 is closed.
+    Actual obs (first 100 chars): The drawer 1 is closed.
+AVAILABLE ACTIONS: examine alarmclock 2,examine drawer 1,go to bed 1,go to d
+    -> Content difference detected!
+  Step 9: action='go to drawer 1...', reward=0.00, done=False, log_prob=-0.6383, entropy=0.7777, prior=0.7758
+    Step 9: log_prob=-0.8805, entropy=0.5179, prior=0.6771
+  [WARNING] Step 10: Observation mismatch!
+    SFT obs (first 100 chars): You open the drawer 1. The drawer 1 is open. In it, you see nothing.
+    Actual obs (first 100 chars): You open the drawer 1. The drawer 1 is open. In it, you see nothing.
+AVAILABLE ACTIONS: close drawer
+    -> Content difference detected!
+  Step 10: action='open drawer 1...', reward=0.00, done=False, log_prob=-0.8805, entropy=0.5179, prior=0.6771
+    Step 10: log_prob=-0.3715, entropy=0.4411, prior=0.8496
+  [WARNING] Step 11: Observation mismatch!
+    SFT obs (first 100 chars): The drawer 2 is closed.
+    Actual obs (first 100 chars): The drawer 2 is closed.
+AVAILABLE ACTIONS: examine alarmclock 2,examine drawer 2,go to bed 1,go to d
+    -> Content difference detected!
+  Step 11: action='go to drawer 2...', reward=0.00, done=False, log_prob=-0.3715, entropy=0.4411, prior=0.8496
+    Step 11: log_prob=-0.2339, entropy=0.2688, prior=0.9016
+  [WARNING] Step 12: Observation mismatch!
+    SFT obs (first 100 chars): You open the drawer 2. The drawer 2 is open. In it, you see a keychain 1.
+    Actual obs (first 100 chars): You open the drawer 2. The drawer 2 is open. In it, you see a keychain 1.
+AVAILABLE ACTIONS: close d
+    -> Content difference detected!
+  Step 12: action='open drawer 2...', reward=0.00, done=False, log_prob=-0.2339, entropy=0.2688, prior=0.9016
+    Step 12: log_prob=-0.1656, entropy=0.3163, prior=0.9311
+  [WARNING] Step 13: Observation mismatch!
+    SFT obs (first 100 chars): The drawer 3 is closed.
+    Actual obs (first 100 chars): The drawer 3 is closed.
+AVAILABLE ACTIONS: examine alarmclock 2,examine drawer 3,go to bed 1,go to d
+    -> Content difference detected!
+  Step 13: action='go to drawer 3...', reward=0.00, done=False, log_prob=-0.1656, entropy=0.3163, prior=0.9311
+    Step 13: log_prob=-0.0607, entropy=0.1383, prior=0.9735
+  [WARNING] Step 14: Observation mismatch!
+    SFT obs (first 100 chars): You open the drawer 3. The drawer 3 is open. In it, you see a cd 1.
+    Actual obs (first 100 chars): You open the drawer 3. The drawer 3 is open. In it, you see a cd 1.
+AVAILABLE ACTIONS: close drawer 
+    -> Content difference detected!
+  Step 14: action='open drawer 3...', reward=0.00, done=False, log_prob=-0.0607, entropy=0.1383, prior=0.9735
+    Step 14: log_prob=-0.1493, entropy=0.3127, prior=0.9371
+  [WARNING] Step 15: Observation mismatch!
+    SFT obs (first 100 chars): On the drawer 4, you see nothing.
+    Actual obs (first 100 chars): On the drawer 4, you see nothing.
+AVAILABLE ACTIONS: examine alarmclock 2,examine drawer 4,examine d
+    -> Content difference detected!
+  Step 15: action='go to drawer 4...', reward=0.00, done=False, log_prob=-0.1493, entropy=0.3127, prior=0.9371
+    Step 15: log_prob=-0.7091, entropy=0.6668, prior=0.7422
+  [WARNING] Step 16: Observation mismatch!
+    SFT obs (first 100 chars): Nothing happens.
+    Actual obs (first 100 chars): Nothing happens.
+AVAILABLE ACTIONS: examine alarmclock 2,examine drawer 4,examine drawer 5,go to bed
+    -> Content difference detected!
+  Step 16: action='go to drawer 5...', reward=0.00, done=False, log_prob=-0.7091, entropy=0.6668, prior=0.7422
+    Step 16: log_prob=-1.0518, entropy=1.0373, prior=0.6509
+  [WARNING] Step 17: Observation mismatch!
+    SFT obs (first 100 chars): 
+    Actual obs (first 100 chars): On the dresser 1, you see a desklamp 1, a mug 3, and a pencil 1.
+AVAILABLE ACTIONS: examine alarmclo
+    -> Content difference detected!
+  Step 17: action='go to dresser 1...', reward=1.00, done=True, log_prob=-1.0518, entropy=1.0373, prior=0.6509
+  [+] SFT trajectory completed successfully at step 17, final_reward=1.00
+  [Golden Value Backup] Backpropagating reward=1.00 from terminal node
+  [Golden Value Backup] Using golden_gamma=0.95 (slower decay)
+
+[+] Golden Path Nodes (value backup applied):
+    Step 0 (depth=0): budget=1.66, used=0, Q=0.858, visits=1, entropy=0.0000, golden_bonus=1.00 [✓]
+    Step 1 (depth=1): budget=1.99, used=0, Q=0.452, visits=2, entropy=0.5792, golden_bonus=1.18 [✓]
+    Step 2 (depth=2): budget=2.24, used=0, Q=0.475, visits=2, entropy=0.7665, golden_bonus=1.35 [✓]
+    Step 3 (depth=3): budget=1.09, used=0, Q=0.501, visits=2, entropy=0.7739, golden_bonus=1.53 [✓]
+    Step 4 (depth=4): budget=3.61, used=0, Q=0.527, visits=2, entropy=0.4295, golden_bonus=1.71 [✓]
+    Step 5 (depth=5): budget=2.37, used=0, Q=0.555, visits=2, entropy=1.2044, golden_bonus=1.88 [✓]
+    Step 6 (depth=6): budget=2.31, used=0, Q=0.584, visits=2, entropy=0.7346, golden_bonus=2.06 [✓]
+    Step 7 (depth=7): budget=1.81, used=0, Q=0.614, visits=2, entropy=0.7457, golden_bonus=2.24 [✓]
+    Step 8 (depth=8): budget=2.25, used=0, Q=0.647, visits=2, entropy=0.6573, golden_bonus=2.41 [✓]
+    Step 9 (depth=9): budget=1.53, used=0, Q=0.681, visits=2, entropy=0.7777, golden_bonus=2.59 [✓]
+    Step 10 (depth=10): budget=1.22, used=0, Q=0.717, visits=2, entropy=0.5179, golden_bonus=2.76 [✓]
+    Step 11 (depth=11): budget=1.00, used=0, Q=0.754, visits=2, entropy=0.4411, golden_bonus=2.94 [✓]
+    Step 12 (depth=12): budget=1.00, used=0, Q=0.794, visits=2, entropy=0.2688, golden_bonus=3.12 [✓]
+    Step 13 (depth=13): budget=1.00, used=0, Q=0.836, visits=2, entropy=0.3163, golden_bonus=3.29 [✓]
+    Step 14 (depth=14): budget=1.00, used=0, Q=0.880, visits=2, entropy=0.1383, golden_bonus=3.47 [✓]
+    Step 15 (depth=15): budget=1.96, used=0, Q=0.926, visits=2, entropy=0.3127, golden_bonus=3.65 [✓]
+    Step 16 (depth=16): budget=3.04, used=0, Q=0.975, visits=2, entropy=0.6668, golden_bonus=3.82 [✓]
+    Step 17 (depth=17): budget=0.00, used=0, Q=0.500, visits=2, entropy=1.0373, golden_bonus=4.00 [✗]
+
+[+] Built tree with 18 nodes, depth 17
+[+] Golden path depth reference: 17
+
+  [Iter 1] Selected leaf:
+    - is_leaf: False
+    - is_terminal: False
+    - is_golden_path: True
+    - visit_count: 1
+    - children: 1
+    - expansion_count: 0
+    - depth: 0
+    - Attempting expansion...
+    - Expansion check: existing_children=1, base_budget=3, n_needed=2
+Processed prompts:   0%|          | 0/2 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 2/2 [00:00<00:00,  3.75it/s, est. speed input: 1298.26 toks/s, output: 210.11 toks/s]Processed prompts: 100%|██████████| 2/2 [00:00<00:00,  3.75it/s, est. speed input: 1298.26 toks/s, output: 210.11 toks/s]
+    - Existing children actions: ['go to dresser 1']
+    - Generated actions: ['go to desk 1', 'go to desk 1']
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+    - Skipping duplicate action: 'go to desk 1'
+  Expanded node: requested=2, generated=2, duplicates_skipped=1, new_children=1, total_children=2, expansion_count=2/3
+    -> Selected: 'go to desk 1...' (exp_count=0, visits=0)
+
+  [Iter 2] Selected leaf:
+    - is_leaf: True
+    - is_terminal: False
+    - is_golden_path: False
+    - visit_count: 0
+    - children: 0
+    - expansion_count: 0
+    - depth: 1
+    - Attempting expansion...
+    - Expansion check: existing_children=0, base_budget=3, n_needed=3
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  7.72it/s, est. speed input: 4700.02 toks/s, output: 432.16 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  7.71it/s, est. speed input: 4700.02 toks/s, output: 432.16 toks/s]
+    - Existing children actions: []
+    - Generated actions: ['take alarmclock 2 from desk 1', 'look', 'go to drawer 1']
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=0, new_children=3, total_children=3, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=1)
+    -> Selected: 'look...' (exp_count=0, visits=0)
+
+  [Iter 3] Selected leaf:
+    - is_leaf: True
+    - is_terminal: False
+    - is_golden_path: False
+    - visit_count: 0
+    - children: 0
+    - expansion_count: 0
+    - depth: 2
+    - Attempting expansion...
+    - Expansion check: existing_children=0, base_budget=3, n_needed=3
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 10.00it/s, est. speed input: 8466.59 toks/s, output: 433.13 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.99it/s, est. speed input: 8466.59 toks/s, output: 433.13 toks/s]
+    - Existing children actions: []
+    - Generated actions: ['look', 'look', 'look']
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+    - Skipping duplicate action: 'look'
+    - Skipping duplicate action: 'look'
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=2)
+    -> Selected: 'go to drawer 1...' (exp_count=0, visits=0)
+
+  [Iter 4] Selected leaf:
+    - is_leaf: True
+    - is_terminal: False
+    - is_golden_path: False
+    - visit_count: 0
+    - children: 0
+    - expansion_count: 0
+    - depth: 2
+    - Attempting expansion...
+    - Expansion check: existing_children=0, base_budget=3, n_needed=3
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.89it/s, est. speed input: 7457.63 toks/s, output: 398.90 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.88it/s, est. speed input: 7457.63 toks/s, output: 398.90 toks/s]
+    - Existing children actions: []
+    - Generated actions: ['examine drawer 1', 'examine drawer 1', 'examine drawer 1']
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+    - Skipping duplicate action: 'examine drawer 1'
+    - Skipping duplicate action: 'examine drawer 1'
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=3)
+    -> Selected: 'look...' (exp_count=3, visits=1)
+    -> Selected: 'look...' (exp_count=0, visits=1)
+
+  [Iter 5] Selected leaf:
+    - is_leaf: True
+    - is_terminal: False
+    - is_golden_path: False
+    - visit_count: 1
+    - children: 0
+    - expansion_count: 0
+    - depth: 3
+    - Attempting expansion...
+    - Expansion check: existing_children=0, base_budget=3, n_needed=3
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 13.01it/s, est. speed input: 13801.02 toks/s, output: 450.90 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 13.00it/s, est. speed input: 13801.02 toks/s, output: 450.90 toks/s]
+    - Existing children actions: []
+    - Generated actions: ['go to dresser 1', 'go to drawer 1', 'go to drawer 1']
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+    - Skipping duplicate action: 'go to drawer 1'
+  Expanded node: requested=3, generated=3, duplicates_skipped=1, new_children=2, total_children=2, expansion_count=3/3
+  MCTS Iter 5/50, time=2.079s, tree_size=26
+    -> Selected: 'go to dresser 1...' (exp_count=0, visits=3)
+Processed prompts:   0%|          | 0/2 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 2/2 [00:00<00:00,  6.71it/s, est. speed input: 3602.69 toks/s, output: 308.59 toks/s]Processed prompts: 100%|██████████| 2/2 [00:00<00:00,  6.70it/s, est. speed input: 3602.69 toks/s, output: 308.59 toks/s]
+    - Existing children actions: ['use desklamp 1']
+    - Generated actions: ['go to desk 1', 'examine dresser 1']
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=2, generated=2, duplicates_skipped=0, new_children=2, total_children=3, expansion_count=2/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=4)
+    -> Selected: 'examine dresser 1...' (exp_count=0, visits=0)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 13.76it/s, est. speed input: 9923.31 toks/s, output: 426.63 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 13.75it/s, est. speed input: 9923.31 toks/s, output: 426.63 toks/s]
+    - Existing children actions: []
+    - Generated actions: ['go to desk 1', 'go to desk 1', 'go to desk 1']
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+    - Skipping duplicate action: 'go to desk 1'
+    - Skipping duplicate action: 'go to desk 1'
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=5)
+    -> Selected: 'go to desk 1...' (exp_count=0, visits=0)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  7.28it/s, est. speed input: 5745.19 toks/s, output: 405.32 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  7.28it/s, est. speed input: 5745.19 toks/s, output: 405.32 toks/s]
+    - Existing children actions: []
+    - Generated actions: ['take alarmclock 3 from desk 1', 'go to desklamp 1', 'take alarmclock 2 from desk 1']
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=0, new_children=3, total_children=3, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=6)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=1)
+    -> Selected: 'go to desklamp 1...' (exp_count=0, visits=0)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 10.79it/s, est. speed input: 10767.79 toks/s, output: 445.93 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 10.78it/s, est. speed input: 10767.79 toks/s, output: 445.93 toks/s]
+    - Existing children actions: []
+    - Generated actions: ['use desklamp 1', 'go to desk 1', 'go to dresser 1']
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=0, new_children=3, total_children=3, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=7)
+    -> Selected: 'use desklamp 1...' (exp_count=0, visits=3)
+Processed prompts:   0%|          | 0/2 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 2/2 [00:00<00:00,  7.81it/s, est. speed input: 5490.27 toks/s, output: 304.56 toks/s]Processed prompts: 100%|██████████| 2/2 [00:00<00:00,  7.80it/s, est. speed input: 5490.27 toks/s, output: 304.56 toks/s]
+    - Existing children actions: ['go to shelf 1']
+    - Generated actions: ['go to desk 1', 'go to desk 1']
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+    - Skipping duplicate action: 'go to desk 1'
+  Expanded node: requested=2, generated=2, duplicates_skipped=1, new_children=1, total_children=2, expansion_count=2/3
+  MCTS Iter 10/50, time=1.237s, tree_size=36
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=8)
+    -> Selected: 'examine dresser 1...' (exp_count=3, visits=1)
+    -> Selected: 'go to desk 1...' (exp_count=0, visits=1)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.72it/s, est. speed input: 9402.26 toks/s, output: 379.18 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.72it/s, est. speed input: 9402.26 toks/s, output: 379.18 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=0, new_children=3, total_children=3, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=9)
+    -> Selected: 'examine dresser 1...' (exp_count=3, visits=2)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=2)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 12.00it/s, est. speed input: 13610.56 toks/s, output: 444.05 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 11.99it/s, est. speed input: 13610.56 toks/s, output: 444.05 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=4)
+    -> Selected: 'go to drawer 1...' (exp_count=3, visits=1)
+    -> Selected: 'examine drawer 1...' (exp_count=0, visits=1)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 18.78it/s, est. speed input: 16450.26 toks/s, output: 469.43 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 18.76it/s, est. speed input: 16450.26 toks/s, output: 469.43 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=5)
+    -> Selected: 'go to drawer 1...' (exp_count=3, visits=2)
+    -> Selected: 'examine drawer 1...' (exp_count=3, visits=2)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 14.37it/s, est. speed input: 14540.49 toks/s, output: 407.06 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 14.36it/s, est. speed input: 14540.49 toks/s, output: 407.06 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=10)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=2)
+    -> Selected: 'take alarmclock 2 from desk 1...' (exp_count=0, visits=0)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 11.03it/s, est. speed input: 10730.41 toks/s, output: 426.39 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 11.02it/s, est. speed input: 10730.41 toks/s, output: 426.39 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+  MCTS Iter 15/50, time=1.261s, tree_size=43
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=11)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=3)
+    -> Selected: 'go to desklamp 1...' (exp_count=3, visits=1)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 10.64it/s, est. speed input: 12434.62 toks/s, output: 425.81 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 10.64it/s, est. speed input: 12434.62 toks/s, output: 425.81 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=1, new_children=2, total_children=2, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=12)
+    -> Selected: 'use desklamp 1...' (exp_count=2, visits=4)
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00,  4.44it/s, est. speed input: 3120.35 toks/s, output: 186.41 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00,  4.43it/s, est. speed input: 3120.35 toks/s, output: 186.41 toks/s]
+  Expanded node: requested=1, generated=1, duplicates_skipped=1, new_children=0, total_children=2, expansion_count=3/3
+    WARNING: All generated actions were duplicates! Budget still increased to 3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=13)
+    -> Selected: 'examine dresser 1...' (exp_count=3, visits=3)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=3)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.18it/s, est. speed input: 10692.80 toks/s, output: 370.17 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.17it/s, est. speed input: 10692.80 toks/s, output: 370.17 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=1, new_children=2, total_children=2, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=6)
+    -> Selected: 'look...' (exp_count=3, visits=2)
+    -> Selected: 'look...' (exp_count=3, visits=2)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.79it/s, est. speed input: 11623.34 toks/s, output: 381.87 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.79it/s, est. speed input: 11623.34 toks/s, output: 381.87 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=1, new_children=2, total_children=2, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=14)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=4)
+    -> Selected: 'take alarmclock 3 from desk 1...' (exp_count=0, visits=1)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 10.29it/s, est. speed input: 9821.85 toks/s, output: 432.37 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 10.29it/s, est. speed input: 9821.85 toks/s, output: 432.37 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=1, new_children=2, total_children=2, expansion_count=3/3
+  MCTS Iter 20/50, time=2.211s, tree_size=51
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=7)
+    -> Selected: 'go to drawer 1...' (exp_count=3, visits=3)
+    -> Selected: 'examine drawer 1...' (exp_count=3, visits=3)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 16.60it/s, est. speed input: 18788.52 toks/s, output: 442.57 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 16.58it/s, est. speed input: 18788.52 toks/s, output: 442.57 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=15)
+    -> Selected: 'examine dresser 1...' (exp_count=3, visits=4)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=4)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  8.19it/s, est. speed input: 11314.68 toks/s, output: 368.67 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  8.19it/s, est. speed input: 11314.68 toks/s, output: 368.67 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=0, new_children=3, total_children=3, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=16)
+    -> Selected: 'use desklamp 1...' (exp_count=3, visits=5)
+    -> Selected: 'go to desk 1...' (exp_count=0, visits=0)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  8.48it/s, est. speed input: 8026.99 toks/s, output: 429.44 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  8.47it/s, est. speed input: 8026.99 toks/s, output: 429.44 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=1, new_children=2, total_children=2, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=8)
+    -> Selected: 'take alarmclock 2 from desk 1...' (exp_count=0, visits=1)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  8.01it/s, est. speed input: 6234.49 toks/s, output: 411.34 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  8.01it/s, est. speed input: 6234.49 toks/s, output: 411.34 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=1, new_children=2, total_children=2, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=9)
+    -> Selected: 'look...' (exp_count=3, visits=3)
+    -> Selected: 'look...' (exp_count=3, visits=3)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 13.70it/s, est. speed input: 18461.89 toks/s, output: 420.27 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 13.69it/s, est. speed input: 18461.89 toks/s, output: 420.27 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+  MCTS Iter 25/50, time=1.301s, tree_size=60
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=10)
+    -> Selected: 'take alarmclock 2 from desk 1...' (exp_count=3, visits=2)
+    -> Selected: 'go to desk 1...' (exp_count=0, visits=0)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  8.70it/s, est. speed input: 8079.13 toks/s, output: 394.22 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  8.69it/s, est. speed input: 8079.13 toks/s, output: 394.22 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=0, new_children=3, total_children=3, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=11)
+    -> Selected: 'go to drawer 1...' (exp_count=3, visits=4)
+    -> Selected: 'examine drawer 1...' (exp_count=3, visits=4)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 12.43it/s, est. speed input: 15946.13 toks/s, output: 401.83 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 12.42it/s, est. speed input: 15946.13 toks/s, output: 401.83 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=17)
+    -> Selected: 'use desklamp 1...' (exp_count=3, visits=6)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=1)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 15.70it/s, est. speed input: 17479.15 toks/s, output: 465.86 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 15.69it/s, est. speed input: 17479.15 toks/s, output: 465.86 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=0, new_children=3, total_children=3, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=18)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=5)
+    -> Selected: 'take alarmclock 2 from desk 1...' (exp_count=3, visits=1)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  7.03it/s, est. speed input: 7897.50 toks/s, output: 417.24 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  7.03it/s, est. speed input: 7897.50 toks/s, output: 417.24 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=12)
+    -> Selected: 'take alarmclock 2 from desk 1...' (exp_count=3, visits=3)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=1)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 11.84it/s, est. speed input: 13014.72 toks/s, output: 426.29 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 11.83it/s, est. speed input: 13014.72 toks/s, output: 426.29 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+  MCTS Iter 30/50, time=1.244s, tree_size=69
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=13)
+    -> Selected: 'take alarmclock 2 from desk 1...' (exp_count=3, visits=4)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=2)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 10.64it/s, est. speed input: 11431.07 toks/s, output: 454.09 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 10.64it/s, est. speed input: 11431.07 toks/s, output: 454.09 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=0, new_children=3, total_children=3, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=14)
+    -> Selected: 'look...' (exp_count=3, visits=4)
+    -> Selected: 'look...' (exp_count=3, visits=4)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 15.69it/s, est. speed input: 23051.63 toks/s, output: 434.12 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 15.68it/s, est. speed input: 23051.63 toks/s, output: 434.12 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=15)
+    -> Selected: 'take alarmclock 2 from desk 1...' (exp_count=3, visits=5)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=3)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 11.53it/s, est. speed input: 14511.65 toks/s, output: 411.40 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 11.53it/s, est. speed input: 14511.65 toks/s, output: 411.40 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=1, new_children=2, total_children=2, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=16)
+    -> Selected: 'look...' (exp_count=3, visits=5)
+    -> Selected: 'look...' (exp_count=3, visits=5)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  7.31it/s, est. speed input: 9002.02 toks/s, output: 394.55 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  7.30it/s, est. speed input: 9002.02 toks/s, output: 394.55 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=0, new_children=3, total_children=3, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=19)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=6)
+    -> Selected: 'take alarmclock 3 from desk 1...' (exp_count=3, visits=2)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 10.82it/s, est. speed input: 12280.56 toks/s, output: 439.98 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 10.81it/s, est. speed input: 12280.56 toks/s, output: 439.98 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+  MCTS Iter 35/50, time=1.265s, tree_size=79
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=20)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=7)
+    -> Selected: 'go to desklamp 1...' (exp_count=3, visits=2)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  6.82it/s, est. speed input: 8203.42 toks/s, output: 332.13 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  6.82it/s, est. speed input: 8203.42 toks/s, output: 332.13 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=0, new_children=3, total_children=3, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=17)
+    -> Selected: 'take alarmclock 2 from desk 1...' (exp_count=3, visits=6)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=4)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.77it/s, est. speed input: 12391.27 toks/s, output: 449.50 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.77it/s, est. speed input: 12391.27 toks/s, output: 449.50 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=1, new_children=2, total_children=2, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=18)
+    -> Selected: 'go to drawer 1...' (exp_count=3, visits=5)
+    -> Selected: 'examine drawer 1...' (exp_count=3, visits=5)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 19.24it/s, est. speed input: 27127.34 toks/s, output: 468.10 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 19.22it/s, est. speed input: 27127.34 toks/s, output: 468.10 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=19)
+    -> Selected: 'take alarmclock 2 from desk 1...' (exp_count=3, visits=7)
+    -> Selected: 'look...' (exp_count=0, visits=1)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.43it/s, est. speed input: 9039.20 toks/s, output: 418.28 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.43it/s, est. speed input: 9039.20 toks/s, output: 418.28 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=1, new_children=2, total_children=2, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=20)
+    -> Selected: 'look...' (exp_count=3, visits=6)
+    -> Selected: 'look...' (exp_count=3, visits=6)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 11.21it/s, est. speed input: 15563.40 toks/s, output: 429.80 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 11.20it/s, est. speed input: 15563.40 toks/s, output: 429.80 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=0, new_children=3, total_children=3, expansion_count=3/3
+  MCTS Iter 40/50, time=3.526s, tree_size=90
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=21)
+    -> Selected: 'use desklamp 1...' (exp_count=3, visits=7)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=2)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.51it/s, est. speed input: 11871.17 toks/s, output: 386.81 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.51it/s, est. speed input: 11871.17 toks/s, output: 386.81 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=0, new_children=3, total_children=3, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=21)
+    -> Selected: 'take alarmclock 2 from desk 1...' (exp_count=3, visits=8)
+    -> Selected: 'look...' (exp_count=3, visits=2)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  8.02it/s, est. speed input: 9154.99 toks/s, output: 398.14 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  8.01it/s, est. speed input: 9154.99 toks/s, output: 398.14 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=0, new_children=3, total_children=3, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=22)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=8)
+    -> Selected: 'take alarmclock 2 from desk 1...' (exp_count=3, visits=2)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.67it/s, est. speed input: 12916.11 toks/s, output: 396.35 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.66it/s, est. speed input: 12916.11 toks/s, output: 396.35 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=1, new_children=2, total_children=2, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=23)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=9)
+    -> Selected: 'take alarmclock 2 from desk 1...' (exp_count=3, visits=3)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  8.77it/s, est. speed input: 13450.47 toks/s, output: 432.82 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  8.77it/s, est. speed input: 13450.47 toks/s, output: 432.82 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=1, new_children=2, total_children=2, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=22)
+    -> Selected: 'look...' (exp_count=3, visits=7)
+    -> Selected: 'look...' (exp_count=3, visits=7)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 16.66it/s, est. speed input: 21793.73 toks/s, output: 433.17 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 16.65it/s, est. speed input: 21793.73 toks/s, output: 433.17 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+  MCTS Iter 45/50, time=1.096s, tree_size=101
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=23)
+    -> Selected: 'go to drawer 1...' (exp_count=3, visits=6)
+    -> Selected: 'examine drawer 1...' (exp_count=3, visits=6)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 14.94it/s, est. speed input: 23255.83 toks/s, output: 448.35 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 14.94it/s, est. speed input: 23255.83 toks/s, output: 448.35 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=24)
+    -> Selected: 'look...' (exp_count=3, visits=8)
+    -> Selected: 'look...' (exp_count=3, visits=8)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 11.34it/s, est. speed input: 18359.99 toks/s, output: 419.56 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 11.33it/s, est. speed input: 18359.99 toks/s, output: 419.56 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=25)
+    -> Selected: 'take alarmclock 2 from desk 1...' (exp_count=3, visits=9)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=5)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 10.62it/s, est. speed input: 11729.02 toks/s, output: 467.43 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00, 10.62it/s, est. speed input: 11729.02 toks/s, output: 467.43 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=24)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=10)
+    -> Selected: 'take alarmclock 3 from desk 1...' (exp_count=3, visits=3)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.62it/s, est. speed input: 10564.27 toks/s, output: 410.49 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.61it/s, est. speed input: 10564.27 toks/s, output: 410.49 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=1, new_children=2, total_children=2, expansion_count=3/3
+    -> Selected: 'go to dresser 1...' (exp_count=2, visits=25)
+    -> Selected: 'go to desk 1...' (exp_count=3, visits=11)
+    -> Selected: 'go to desklamp 1...' (exp_count=3, visits=3)
+Processed prompts:   0%|          | 0/3 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.96it/s, est. speed input: 14146.98 toks/s, output: 451.61 toks/s]Processed prompts: 100%|██████████| 3/3 [00:00<00:00,  9.96it/s, est. speed input: 14146.98 toks/s, output: 451.61 toks/s]
+[Warning] Server-side clone failed: Server clone failed: 'TextworldBatchGymEnv' object has no attribute 'game_files', falling back to replay method
+  Expanded node: requested=3, generated=3, duplicates_skipped=2, new_children=1, total_children=1, expansion_count=3/3
+  MCTS Iter 50/50, time=1.382s, tree_size=107
+
+============================================================
+LLM-MCTS Search Summary
+============================================================
+Simulations: 50
+Total time: 122.72s
+Avg iteration time: 2454.50ms
+Tree size: 107 nodes
+Tree depth: 17
+Avg expansion entropy: 0.000
+
+Top 5 actions:
+  1. go to dresser 1                          | visits=  26 | Q=0.106 | P=0.603
+  2. go to desk 1                             | visits=  26 | Q=0.070 | P=0.875
+  3. go to desk 1                             | visits=  12 | Q=0.158 | P=0.893
+  4. take alarmclock 2 from desk 1            | visits=  10 | Q=0.185 | P=0.897
+  5. look                                     | visits=   9 | Q=0.000 | P=0.806
+============================================================
+
+[Search completed]
+  Tree size: 107
+  Tree depth: 17
+  Root visits: 51
+  Search time: 122.73s
+  Trajectories collected: 44
+  Task 4: Tree size=107, Depth=17, Trajectories=44, Time=122.7s
+  Saved tree to: mcts_results/Qwen2.5-3B-Instruct_RandomPUCT_T1.0_20260313_115021/task_0004_mcts.json
+  Saved trajectories to: mcts_results/Qwen2.5-3B-Instruct_RandomPUCT_T1.0_20260313_115021/task_traj_0004.json
+
+============================================================
+MCTS Data Collection Summary
+============================================================
+Tasks: 1
+Total search time: 122.73s
+Avg search time: 122.73s
+Total nodes collected: 107
+Avg nodes per tree: 107
+Output: ./mcts_results/Qwen2.5-3B-Instruct_RandomPUCT_T1.0_20260313_115021
+============================================================

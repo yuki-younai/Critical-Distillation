@@ -1,0 +1,1450 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+INFO:     Started server process [455132]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:36003 (Press CTRL+C to quit)
+Initializing AlfredTWEnv...
+-------Env 0 created--------
+INFO:     127.0.0.1:46102 - "POST /create HTTP/1.1" 200 OK
+body id=0 game=4 world_type='Text'
+INFO:     127.0.0.1:46108 - "POST /reset HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:59978 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 2 created--------
+INFO:     127.0.0.1:59984 - "POST /create HTTP/1.1" 200 OK
+body id=2 game=4 world_type='Text'
+INFO:     127.0.0.1:59998 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60000 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60006 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60022 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60032 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60038 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60046 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60058 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60072 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60076 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40702 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40706 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40722 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40736 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40748 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40764 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40772 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40784 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:40786 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 4 created--------
+INFO:     127.0.0.1:40802 - "POST /create HTTP/1.1" 200 OK
+body id=4 game=4 world_type='Text'
+INFO:     127.0.0.1:40810 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40824 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:40834 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 6 created--------
+INFO:     127.0.0.1:40844 - "POST /create HTTP/1.1" 200 OK
+body id=6 game=4 world_type='Text'
+INFO:     127.0.0.1:40858 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40868 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40874 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:40876 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 8 created--------
+INFO:     127.0.0.1:40878 - "POST /create HTTP/1.1" 200 OK
+body id=8 game=4 world_type='Text'
+INFO:     127.0.0.1:40892 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40900 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40914 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:40916 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 10 created--------
+INFO:     127.0.0.1:40920 - "POST /create HTTP/1.1" 200 OK
+body id=10 game=4 world_type='Text'
+INFO:     127.0.0.1:40926 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40934 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40946 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:40960 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 12 created--------
+INFO:     127.0.0.1:40966 - "POST /create HTTP/1.1" 200 OK
+body id=12 game=4 world_type='Text'
+INFO:     127.0.0.1:40968 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40970 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40984 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40996 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:41002 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 14 created--------
+INFO:     127.0.0.1:41016 - "POST /create HTTP/1.1" 200 OK
+body id=14 game=4 world_type='Text'
+INFO:     127.0.0.1:41032 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41038 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41048 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41052 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:41060 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 16 created--------
+INFO:     127.0.0.1:41066 - "POST /create HTTP/1.1" 200 OK
+body id=16 game=4 world_type='Text'
+INFO:     127.0.0.1:41072 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41082 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41090 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41096 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41110 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:41114 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 18 created--------
+INFO:     127.0.0.1:41130 - "POST /create HTTP/1.1" 200 OK
+body id=18 game=4 world_type='Text'
+INFO:     127.0.0.1:41138 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41152 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41162 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41176 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41188 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:41192 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 20 created--------
+INFO:     127.0.0.1:41196 - "POST /create HTTP/1.1" 200 OK
+body id=20 game=4 world_type='Text'
+INFO:     127.0.0.1:41210 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36632 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36638 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:36652 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 22 created--------
+INFO:     127.0.0.1:36668 - "POST /create HTTP/1.1" 200 OK
+body id=22 game=4 world_type='Text'
+INFO:     127.0.0.1:36680 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36694 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36700 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:36710 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 24 created--------
+INFO:     127.0.0.1:36716 - "POST /create HTTP/1.1" 200 OK
+body id=24 game=4 world_type='Text'
+INFO:     127.0.0.1:36722 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36734 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36748 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36758 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:36774 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 26 created--------
+INFO:     127.0.0.1:36778 - "POST /create HTTP/1.1" 200 OK
+body id=26 game=4 world_type='Text'
+INFO:     127.0.0.1:36786 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36792 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36804 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36812 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:36818 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 28 created--------
+INFO:     127.0.0.1:36832 - "POST /create HTTP/1.1" 200 OK
+body id=28 game=4 world_type='Text'
+INFO:     127.0.0.1:36834 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36850 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36860 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36876 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:36880 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 30 created--------
+INFO:     127.0.0.1:36886 - "POST /create HTTP/1.1" 200 OK
+body id=30 game=4 world_type='Text'
+INFO:     127.0.0.1:36894 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36906 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36918 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36922 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:36930 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 32 created--------
+INFO:     127.0.0.1:36938 - "POST /create HTTP/1.1" 200 OK
+body id=32 game=4 world_type='Text'
+INFO:     127.0.0.1:36946 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36956 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36970 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36986 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36994 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:36996 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 34 created--------
+INFO:     127.0.0.1:37008 - "POST /create HTTP/1.1" 200 OK
+body id=34 game=4 world_type='Text'
+INFO:     127.0.0.1:37018 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37030 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37034 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37038 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37046 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:37052 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 36 created--------
+INFO:     127.0.0.1:37068 - "POST /create HTTP/1.1" 200 OK
+body id=36 game=4 world_type='Text'
+INFO:     127.0.0.1:37082 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37084 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37086 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37090 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37098 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:37108 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 38 created--------
+INFO:     127.0.0.1:37112 - "POST /create HTTP/1.1" 200 OK
+body id=38 game=4 world_type='Text'
+INFO:     127.0.0.1:37114 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37126 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37136 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37146 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:41392 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 40 created--------
+INFO:     127.0.0.1:41408 - "POST /create HTTP/1.1" 200 OK
+body id=40 game=4 world_type='Text'
+INFO:     127.0.0.1:41416 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41428 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41438 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41444 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41446 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:41458 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 42 created--------
+INFO:     127.0.0.1:41460 - "POST /create HTTP/1.1" 200 OK
+body id=42 game=4 world_type='Text'
+INFO:     127.0.0.1:41464 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41476 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41492 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41502 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41514 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:41520 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 44 created--------
+INFO:     127.0.0.1:41530 - "POST /create HTTP/1.1" 200 OK
+body id=44 game=4 world_type='Text'
+INFO:     127.0.0.1:41536 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41542 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41552 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41568 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41574 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:41588 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 46 created--------
+INFO:     127.0.0.1:41590 - "POST /create HTTP/1.1" 200 OK
+body id=46 game=4 world_type='Text'
+INFO:     127.0.0.1:41602 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41610 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41622 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41638 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41648 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41658 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:41664 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 48 created--------
+INFO:     127.0.0.1:41680 - "POST /create HTTP/1.1" 200 OK
+body id=48 game=4 world_type='Text'
+INFO:     127.0.0.1:41682 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41698 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41706 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41712 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41720 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:41726 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 50 created--------
+INFO:     127.0.0.1:41738 - "POST /create HTTP/1.1" 200 OK
+body id=50 game=4 world_type='Text'
+INFO:     127.0.0.1:41740 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41750 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41768 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41786 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:41800 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 52 created--------
+INFO:     127.0.0.1:41814 - "POST /create HTTP/1.1" 200 OK
+body id=52 game=4 world_type='Text'
+INFO:     127.0.0.1:41824 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41832 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41834 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41844 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41852 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:41860 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 54 created--------
+INFO:     127.0.0.1:41866 - "POST /create HTTP/1.1" 200 OK
+body id=54 game=4 world_type='Text'
+INFO:     127.0.0.1:41870 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41880 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41886 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41900 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41904 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41912 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:41924 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 56 created--------
+INFO:     127.0.0.1:41928 - "POST /create HTTP/1.1" 200 OK
+body id=56 game=4 world_type='Text'
+INFO:     127.0.0.1:41932 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41946 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41958 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41974 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41978 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53592 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:53594 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 58 created--------
+INFO:     127.0.0.1:53602 - "POST /create HTTP/1.1" 200 OK
+body id=58 game=4 world_type='Text'
+INFO:     127.0.0.1:53608 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53624 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53640 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53644 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53654 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53664 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:53670 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 60 created--------
+INFO:     127.0.0.1:53684 - "POST /create HTTP/1.1" 200 OK
+body id=60 game=4 world_type='Text'
+INFO:     127.0.0.1:53700 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53712 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53716 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53718 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53728 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53738 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:53754 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 62 created--------
+INFO:     127.0.0.1:53760 - "POST /create HTTP/1.1" 200 OK
+body id=62 game=4 world_type='Text'
+INFO:     127.0.0.1:53764 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53776 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53784 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53792 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53800 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53816 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:53826 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 64 created--------
+INFO:     127.0.0.1:53838 - "POST /create HTTP/1.1" 200 OK
+body id=64 game=4 world_type='Text'
+INFO:     127.0.0.1:53848 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53858 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53866 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53868 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53874 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53882 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:53892 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 66 created--------
+INFO:     127.0.0.1:53898 - "POST /create HTTP/1.1" 200 OK
+body id=66 game=4 world_type='Text'
+INFO:     127.0.0.1:53904 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53914 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53920 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53928 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53942 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:53952 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 68 created--------
+INFO:     127.0.0.1:53960 - "POST /create HTTP/1.1" 200 OK
+body id=68 game=4 world_type='Text'
+INFO:     127.0.0.1:53966 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53978 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54004 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54006 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:54010 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 70 created--------
+INFO:     127.0.0.1:54020 - "POST /create HTTP/1.1" 200 OK
+body id=70 game=4 world_type='Text'
+INFO:     127.0.0.1:54036 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54038 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54052 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54060 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54062 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54072 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54078 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:54084 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 72 created--------
+INFO:     127.0.0.1:54092 - "POST /create HTTP/1.1" 200 OK
+body id=72 game=4 world_type='Text'
+INFO:     127.0.0.1:54100 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54106 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54108 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54116 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54124 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54134 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54142 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:54154 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 74 created--------
+INFO:     127.0.0.1:54158 - "POST /create HTTP/1.1" 200 OK
+body id=74 game=4 world_type='Text'
+INFO:     127.0.0.1:54164 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50502 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50510 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50512 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50520 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50524 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50526 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:50534 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 76 created--------
+INFO:     127.0.0.1:50536 - "POST /create HTTP/1.1" 200 OK
+body id=76 game=4 world_type='Text'
+INFO:     127.0.0.1:50548 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50554 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50570 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50582 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50596 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50612 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50618 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:50626 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 78 created--------
+INFO:     127.0.0.1:50630 - "POST /create HTTP/1.1" 200 OK
+body id=78 game=4 world_type='Text'
+INFO:     127.0.0.1:50636 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50642 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50654 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50662 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50670 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:50684 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 80 created--------
+INFO:     127.0.0.1:50690 - "POST /create HTTP/1.1" 200 OK
+body id=80 game=4 world_type='Text'
+INFO:     127.0.0.1:50696 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50710 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50726 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50738 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50740 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:50752 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 82 created--------
+INFO:     127.0.0.1:50754 - "POST /create HTTP/1.1" 200 OK
+body id=82 game=4 world_type='Text'
+INFO:     127.0.0.1:50760 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50764 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50770 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50774 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:50788 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 84 created--------
+INFO:     127.0.0.1:50790 - "POST /create HTTP/1.1" 200 OK
+body id=84 game=4 world_type='Text'
+INFO:     127.0.0.1:50800 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50808 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50810 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50812 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:50818 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 86 created--------
+INFO:     127.0.0.1:50824 - "POST /create HTTP/1.1" 200 OK
+body id=86 game=4 world_type='Text'
+INFO:     127.0.0.1:50836 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50844 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50860 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50870 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50884 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50894 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50910 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:50922 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 88 created--------
+INFO:     127.0.0.1:50924 - "POST /create HTTP/1.1" 200 OK
+body id=88 game=4 world_type='Text'
+INFO:     127.0.0.1:50930 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50938 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50948 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50952 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50966 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:50980 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 90 created--------
+INFO:     127.0.0.1:50988 - "POST /create HTTP/1.1" 200 OK
+body id=90 game=4 world_type='Text'
+INFO:     127.0.0.1:50996 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51002 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51014 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51026 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51042 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:51054 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 92 created--------
+INFO:     127.0.0.1:51062 - "POST /create HTTP/1.1" 200 OK
+body id=92 game=4 world_type='Text'
+INFO:     127.0.0.1:51064 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43384 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43396 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43412 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43422 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:43434 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 94 created--------
+INFO:     127.0.0.1:43436 - "POST /create HTTP/1.1" 200 OK
+body id=94 game=4 world_type='Text'
+INFO:     127.0.0.1:43452 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43466 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43480 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43486 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43490 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43504 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43510 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43520 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:43524 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 96 created--------
+INFO:     127.0.0.1:43526 - "POST /create HTTP/1.1" 200 OK
+body id=96 game=4 world_type='Text'
+INFO:     127.0.0.1:43536 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43552 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43562 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43574 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43576 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43584 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:43600 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 98 created--------
+INFO:     127.0.0.1:43604 - "POST /create HTTP/1.1" 200 OK
+body id=98 game=4 world_type='Text'
+INFO:     127.0.0.1:43618 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43626 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43634 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43642 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43644 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43650 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:43658 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 100 created--------
+INFO:     127.0.0.1:43666 - "POST /create HTTP/1.1" 200 OK
+body id=100 game=4 world_type='Text'
+INFO:     127.0.0.1:43682 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43686 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43700 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43708 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43710 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43714 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:43724 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 102 created--------
+INFO:     127.0.0.1:43728 - "POST /create HTTP/1.1" 200 OK
+body id=102 game=4 world_type='Text'
+INFO:     127.0.0.1:43732 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43748 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43750 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43760 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43776 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43788 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:43790 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 104 created--------
+INFO:     127.0.0.1:43806 - "POST /create HTTP/1.1" 200 OK
+body id=104 game=4 world_type='Text'
+INFO:     127.0.0.1:43812 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43826 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43830 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43840 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43850 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43854 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:43862 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 106 created--------
+INFO:     127.0.0.1:43874 - "POST /create HTTP/1.1" 200 OK
+body id=106 game=4 world_type='Text'
+INFO:     127.0.0.1:43886 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43902 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43906 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43910 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43912 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43918 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:43924 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 108 created--------
+INFO:     127.0.0.1:43926 - "POST /create HTTP/1.1" 200 OK
+body id=108 game=4 world_type='Text'
+INFO:     127.0.0.1:43940 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43956 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43964 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43972 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43976 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43982 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:43984 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 110 created--------
+INFO:     127.0.0.1:43994 - "POST /create HTTP/1.1" 200 OK
+body id=110 game=4 world_type='Text'
+INFO:     127.0.0.1:44004 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34320 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34322 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34336 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34340 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34346 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:34356 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 112 created--------
+INFO:     127.0.0.1:34364 - "POST /create HTTP/1.1" 200 OK
+body id=112 game=4 world_type='Text'
+INFO:     127.0.0.1:34374 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34380 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34382 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34386 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34394 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34410 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34418 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34432 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:34446 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 114 created--------
+INFO:     127.0.0.1:34462 - "POST /create HTTP/1.1" 200 OK
+body id=114 game=4 world_type='Text'
+INFO:     127.0.0.1:34478 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34480 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34484 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34486 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34490 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34498 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34502 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:34514 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 116 created--------
+INFO:     127.0.0.1:34530 - "POST /create HTTP/1.1" 200 OK
+body id=116 game=4 world_type='Text'
+INFO:     127.0.0.1:34536 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34550 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34564 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34566 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34580 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34584 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34588 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:34596 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 118 created--------
+INFO:     127.0.0.1:34602 - "POST /create HTTP/1.1" 200 OK
+body id=118 game=4 world_type='Text'
+INFO:     127.0.0.1:34610 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34620 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34634 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34640 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34652 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34664 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:34672 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 120 created--------
+INFO:     127.0.0.1:34676 - "POST /create HTTP/1.1" 200 OK
+body id=120 game=4 world_type='Text'
+INFO:     127.0.0.1:34680 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34682 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34686 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34688 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34696 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34702 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:34718 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 122 created--------
+INFO:     127.0.0.1:34730 - "POST /create HTTP/1.1" 200 OK
+body id=122 game=4 world_type='Text'
+INFO:     127.0.0.1:34734 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34736 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34744 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34752 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34758 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34762 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:34764 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 124 created--------
+INFO:     127.0.0.1:34776 - "POST /create HTTP/1.1" 200 OK
+body id=124 game=4 world_type='Text'
+INFO:     127.0.0.1:34788 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34794 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34798 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34804 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34818 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34832 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:51190 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 126 created--------
+INFO:     127.0.0.1:51206 - "POST /create HTTP/1.1" 200 OK
+body id=126 game=4 world_type='Text'
+INFO:     127.0.0.1:51216 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51226 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51228 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51244 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51256 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51262 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:51270 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 128 created--------
+INFO:     127.0.0.1:51282 - "POST /create HTTP/1.1" 200 OK
+body id=128 game=4 world_type='Text'
+INFO:     127.0.0.1:51292 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51296 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51302 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51316 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51328 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51330 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:51340 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 130 created--------
+INFO:     127.0.0.1:51346 - "POST /create HTTP/1.1" 200 OK
+body id=130 game=4 world_type='Text'
+INFO:     127.0.0.1:51362 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51374 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51378 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51388 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51402 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51414 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:51426 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 132 created--------
+INFO:     127.0.0.1:51434 - "POST /create HTTP/1.1" 200 OK
+body id=132 game=4 world_type='Text'
+INFO:     127.0.0.1:51450 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51452 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51458 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51460 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51466 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51480 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51490 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:51496 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 134 created--------
+INFO:     127.0.0.1:51506 - "POST /create HTTP/1.1" 200 OK
+body id=134 game=4 world_type='Text'
+INFO:     127.0.0.1:51516 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51524 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51540 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51556 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51558 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51568 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51578 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:51588 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 136 created--------
+INFO:     127.0.0.1:51594 - "POST /create HTTP/1.1" 200 OK
+body id=136 game=4 world_type='Text'
+INFO:     127.0.0.1:51602 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51608 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51618 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51622 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51638 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51642 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51654 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51662 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:51664 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 138 created--------
+INFO:     127.0.0.1:51666 - "POST /create HTTP/1.1" 200 OK
+body id=138 game=4 world_type='Text'
+INFO:     127.0.0.1:51674 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51680 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51686 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51694 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51706 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:51710 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 140 created--------
+INFO:     127.0.0.1:51726 - "POST /create HTTP/1.1" 200 OK
+body id=140 game=4 world_type='Text'
+INFO:     127.0.0.1:51734 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51742 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51754 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51760 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51774 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:51778 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 142 created--------
+INFO:     127.0.0.1:51786 - "POST /create HTTP/1.1" 200 OK
+body id=142 game=4 world_type='Text'
+INFO:     127.0.0.1:51794 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52872 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52874 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52876 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52878 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52892 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52894 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:52910 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 144 created--------
+INFO:     127.0.0.1:52914 - "POST /create HTTP/1.1" 200 OK
+body id=144 game=4 world_type='Text'
+INFO:     127.0.0.1:52916 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52920 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52928 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52942 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52944 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52954 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52966 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:52972 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 146 created--------
+INFO:     127.0.0.1:52978 - "POST /create HTTP/1.1" 200 OK
+body id=146 game=4 world_type='Text'
+INFO:     127.0.0.1:52980 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52988 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52994 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53004 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53006 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53016 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53026 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:53038 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 148 created--------
+INFO:     127.0.0.1:53046 - "POST /create HTTP/1.1" 200 OK
+body id=148 game=4 world_type='Text'
+INFO:     127.0.0.1:53054 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53064 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53070 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53082 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53094 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53104 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53106 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:53110 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 150 created--------
+INFO:     127.0.0.1:53122 - "POST /create HTTP/1.1" 200 OK
+body id=150 game=4 world_type='Text'
+INFO:     127.0.0.1:53136 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53150 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53164 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53176 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53184 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53194 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53198 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:53212 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 152 created--------
+INFO:     127.0.0.1:53214 - "POST /create HTTP/1.1" 200 OK
+body id=152 game=4 world_type='Text'
+INFO:     127.0.0.1:53224 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53236 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53244 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53258 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53270 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53292 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:53308 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 154 created--------
+INFO:     127.0.0.1:53310 - "POST /create HTTP/1.1" 200 OK
+body id=154 game=4 world_type='Text'
+INFO:     127.0.0.1:53322 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53332 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53340 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53346 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53362 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53376 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:53380 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 156 created--------
+INFO:     127.0.0.1:53394 - "POST /create HTTP/1.1" 200 OK
+body id=156 game=4 world_type='Text'
+INFO:     127.0.0.1:53402 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53406 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53420 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53424 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53438 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53454 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:53458 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 158 created--------
+INFO:     127.0.0.1:53468 - "POST /create HTTP/1.1" 200 OK
+body id=158 game=4 world_type='Text'
+INFO:     127.0.0.1:53482 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53486 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53500 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53508 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53522 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53534 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:53538 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 160 created--------
+INFO:     127.0.0.1:53540 - "POST /create HTTP/1.1" 200 OK
+body id=160 game=4 world_type='Text'
+INFO:     127.0.0.1:53546 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35406 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35422 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35434 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35448 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35462 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35470 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:35472 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 162 created--------
+INFO:     127.0.0.1:35482 - "POST /create HTTP/1.1" 200 OK
+body id=162 game=4 world_type='Text'
+INFO:     127.0.0.1:35492 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35500 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35506 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35518 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35524 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35532 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35534 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:35546 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 164 created--------
+INFO:     127.0.0.1:35552 - "POST /create HTTP/1.1" 200 OK
+body id=164 game=4 world_type='Text'
+INFO:     127.0.0.1:35556 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35568 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35578 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35584 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35600 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35604 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35606 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35612 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:35626 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 166 created--------
+INFO:     127.0.0.1:35636 - "POST /create HTTP/1.1" 200 OK
+body id=166 game=4 world_type='Text'
+INFO:     127.0.0.1:35644 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35646 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35650 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35654 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35664 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35678 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35690 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35694 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:35706 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 168 created--------
+INFO:     127.0.0.1:35712 - "POST /create HTTP/1.1" 200 OK
+body id=168 game=4 world_type='Text'
+INFO:     127.0.0.1:35726 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35738 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35754 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35756 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35768 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35774 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35790 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:35800 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 170 created--------
+INFO:     127.0.0.1:35812 - "POST /create HTTP/1.1" 200 OK
+body id=170 game=4 world_type='Text'
+INFO:     127.0.0.1:35822 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35836 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35848 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35862 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35874 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35882 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35890 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35902 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35912 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35928 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:35936 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 172 created--------
+INFO:     127.0.0.1:35944 - "POST /create HTTP/1.1" 200 OK
+body id=172 game=4 world_type='Text'
+INFO:     127.0.0.1:35960 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35966 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35976 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35984 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35990 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36006 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36010 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36018 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36020 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:36022 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 174 created--------
+INFO:     127.0.0.1:36030 - "POST /create HTTP/1.1" 200 OK
+body id=174 game=4 world_type='Text'
+INFO:     127.0.0.1:36040 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36048 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36054 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36058 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36068 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36076 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:36082 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 176 created--------
+INFO:     127.0.0.1:36092 - "POST /create HTTP/1.1" 200 OK
+body id=176 game=4 world_type='Text'
+INFO:     127.0.0.1:36108 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35394 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35406 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35408 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35422 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35436 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:35440 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 178 created--------
+INFO:     127.0.0.1:35452 - "POST /create HTTP/1.1" 200 OK
+body id=178 game=4 world_type='Text'
+INFO:     127.0.0.1:35458 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35460 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35464 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35470 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35478 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35490 - "POST /step HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/data/szs/250010072/gwy/Agent-Distillation/AgentGym-main/agentenv-alfworld/agentenv_alfworld/env_wrapper.py", line 191, in clone
+    self.env[new_id].game_files = source_env.game_files
+AttributeError: 'TextworldBatchGymEnv' object has no attribute 'game_files'. Did you mean: 'gamefiles'?
+Initializing AlfredTWEnv...
+INFO:     127.0.0.1:35498 - "POST /clone HTTP/1.1" 200 OK
+Initializing AlfredTWEnv...
+-------Env 180 created--------
+INFO:     127.0.0.1:35512 - "POST /create HTTP/1.1" 200 OK
+body id=180 game=4 world_type='Text'
+INFO:     127.0.0.1:35514 - "POST /reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35518 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35532 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35544 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35556 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35570 - "POST /step HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35576 - "POST /step HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [455132]

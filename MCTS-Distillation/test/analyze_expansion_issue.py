@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""
+简单测试：验证 MCTS 扩展是否工作
+"""
+
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+
+print("="*70)
+print("测试 MCTS 扩展逻辑")
+print("="*70)
+
+# 模拟黄金路径结构
+print("\n1. 黄金路径结构:")
+print("   root (visit_count=0, children=1)")
+print("     └─ node1 (visit_count=1, children=1, is_golden_path=True)")
+print("         └─ node2 (visit_count=1, children=1, is_golden_path=True)")
+print("             └─ node3 (visit_count=1, children=1, is_golden_path=True)")
+print("                 └─ node4 (visit_count=1, children=0, is_golden_path=True, is_terminal=True)")
+
+print("\n2. MCTS 配置:")
+print("   n_simulations = 100")
+print("   n_actions_per_expansion = 3")
+
+print("\n3. 第一次迭代分析:")
+print("   Selection:")
+print("     - 从 root 开始")
+print("     - root 不是叶子（有子节点），继续选择")
+print("     - 选择 node1（唯一子节点）")
+print("     - node1 不是叶子，继续选择")
+print("     - 选择 node2")
+print("     - node2 不是叶子，继续选择")
+print("     - 选择 node3")
+print("     - node3 不是叶子，继续选择")
+print("     - 选择 node4")
+print("     - node4 是终止节点，停止")
+print("     - 返回 leaf = node4")
+print()
+print("   Expansion:")
+print("     - leaf.is_terminal = True")
+print("     - 不扩展")
+print()
+print("   Backup:")
+print("     - 从 node4 回溯到 root")
+print("     - 所有节点 visit_count +1")
+
+print("\n4. 第二次迭代分析:")
+print("   Selection:")
+print("     - 从 root 开始")
+print("     - root 不是叶子，选择子节点")
+print("     - 使用 UCT/PUCT 选择：")
+print("       * node1: visit_count=2, Q=..., UCT=...")
+print("     - 选择 node1")
+print("     - node1 不是叶子（有 1 个子节点），继续选择")
+print("     - 问题：node1 应该是叶子吗？")
+print("       * is_leaf = (len(children) == 0)")
+print("       * node1.children = 1")
+print("       * is_leaf = False")
+print("     - 继续选择到 node4（终止节点）")
+print()
+print("   问题：Selection 总是选择到终止节点！")
+
+print("\n5. 根本问题:")
+print("   - 黄金路径节点不是叶子（都有子节点）")
+print("   - Selection 会一直遍历到终止节点")
+print("   - 终止节点不会被扩展")
+print("   - 需要在黄金路径的中间节点扩展")
+
+print("\n6. 解决方案:")
+print("   方案 A：修改 is_leaf 的定义")
+print("     - 当前：is_leaf = (len(children) == 0)")
+print("     - 修改：is_leaf = (len(children) < n_actions_per_expansion)")
+print("     - 效果：黄金路径节点会被视为叶子，可以扩展")
+print()
+print("   方案 B：修改 Selection 逻辑")
+print("     - 在 Selection 中，如果节点的子节点数 < n_actions_per_expansion")
+print("     - 则停止选择，返回该节点进行扩展")
+print()
+print("   方案 C：强制扩展黄金路径节点")
+print("     - 在 SFT 构建后，强制扩展所有黄金路径的中间节点")
+
+print("\n" + "="*70)
+print("推荐：方案 B（修改 Selection 逻辑）")
+print("="*70)

@@ -1,0 +1,50 @@
+# LLM-based MCTS Configuration
+
+# Model Configuration
+model:
+  type: vllm  # vllm, openai, anthropic
+  path: null  # model path for vllm or model name for API
+  # vLLM specific
+  gpu_memory_utilization: 0.8
+  tensor_parallel_size: 1
+  max_model_len: 8192
+  dtype: bfloat16
+  # API specific
+  api_key: null
+  api_base: null
+  timeout: 60
+
+# Environment Configuration
+environment:
+  type: alfworld
+  env_server_base: http://127.0.0.1:36003
+  timeout: 300
+  action_format: react
+
+# MCTS Configuration
+mcts:
+  n_simulations: 20
+  max_depth: 30
+  gamma: 0.99
+  c_puct: 1.414
+  use_puct: false
+  n_actions_per_expansion: 5
+  temperature: 0.7
+  top_p: 0.9
+  use_value_eval: true
+  value_weight: 0.5
+
+# Agent Configuration
+agent:
+  mode: from_scratch  # from_scratch, from_sft
+  re_plan_freq: 1
+  max_plan_length: 10
+  use_mcts_plan: true
+  max_steps: 50
+
+# Output Configuration
+output:
+  output_dir: ./mcts_results
+  verbose: true
+  save_tree: true
+  save_trajectory: true
