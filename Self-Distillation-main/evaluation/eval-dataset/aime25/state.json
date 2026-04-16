@@ -1,0 +1,19 @@
+{
+  "_data_files": [
+    {
+      "filename": "data-00000-of-00001.arrow"
+    }
+  ],
+  "_fingerprint": "bd98cbae42afd3e5",
+  "_format_columns": [
+    "ability",
+    "data_source",
+    "extra_info",
+    "prompt",
+    "reward_model"
+  ],
+  "_format_kwargs": {},
+  "_format_type": null,
+  "_output_all_columns": false,
+  "_split": null
+}

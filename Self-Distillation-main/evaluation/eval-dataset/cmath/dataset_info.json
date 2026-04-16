@@ -1,0 +1,84 @@
+{
+  "builder_name": "json",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "cmath",
+  "dataset_size": 258584,
+  "description": "",
+  "download_checksums": {
+    "/mnt/public/gpfs-jd/data/RL_Data/origin/cmath/cmath_dev.jsonl": {
+      "num_bytes": 119574,
+      "checksum": null
+    },
+    "/mnt/public/gpfs-jd/data/RL_Data/origin/cmath/cmath_test.jsonl": {
+      "num_bytes": 222216,
+      "checksum": null
+    }
+  },
+  "download_size": 341790,
+  "features": {
+    "data_source": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "prompt": [
+      {
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "role": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      }
+    ],
+    "ability": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "reward_model": {
+      "ground_truth": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "style": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    },
+    "extra_info": {
+      "index": {
+        "dtype": "int64",
+        "_type": "Value"
+      },
+      "split": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 600374,
+  "splits": {
+    "validation": {
+      "name": "validation",
+      "num_bytes": 90174,
+      "num_examples": 600,
+      "dataset_name": "cmath"
+    },
+    "test": {
+      "name": "test",
+      "num_bytes": 168410,
+      "num_examples": 1098,
+      "dataset_name": "cmath"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "amc23",
+  "dataset_size": 14881,
+  "description": "",
+  "download_checksums": {
+    "/mnt/public/gpfs-jd/data/RL_Data/origin/Evaluation_data/amc23/0000.parquet": {
+      "num_bytes": 11935,
+      "checksum": null
+    }
+  },
+  "download_size": 11935,
+  "features": {
+    "data_source": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "prompt": [
+      {
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "role": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      }
+    ],
+    "ability": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "reward_model": {
+      "ground_truth": {
+        "dtype": "float64",
+        "_type": "Value"
+      },
+      "style": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    },
+    "extra_info": {
+      "index": {
+        "dtype": "int64",
+        "_type": "Value"
+      },
+      "split": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 26816,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 14881,
+      "num_examples": 40,
+      "dataset_name": "amc23"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

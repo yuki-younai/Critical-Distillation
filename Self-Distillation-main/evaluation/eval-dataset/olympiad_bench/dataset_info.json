@@ -1,0 +1,84 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "olympiad_bench",
+  "dataset_size": 1351926,
+  "description": "",
+  "download_checksums": {
+    "/mnt/public/gpfs-jd/data/RL_Data/origin/Evaluation_data/OlympiadBench/0000.parquet": {
+      "num_bytes": 628538,
+      "checksum": null
+    }
+  },
+  "download_size": 628538,
+  "features": {
+    "data_source": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "prompt": [
+      {
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "role": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      }
+    ],
+    "ability": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "reward_model": {
+      "ground_truth": {
+        "feature": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "_type": "Sequence"
+      },
+      "style": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    },
+    "extra_info": {
+      "index": {
+        "dtype": "int64",
+        "_type": "Value"
+      },
+      "solution": {
+        "feature": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "_type": "Sequence"
+      },
+      "split": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 1980464,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 1351926,
+      "num_examples": 675,
+      "dataset_name": "olympiad_bench"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

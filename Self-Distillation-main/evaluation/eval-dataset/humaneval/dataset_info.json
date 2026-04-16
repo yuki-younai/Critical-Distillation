@@ -1,0 +1,94 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "humaneval",
+  "dataset_size": 194394,
+  "description": "",
+  "download_checksums": {
+    "/mnt/public/gpfs-jd/data/RL_Data/origin/Evaluation_data/code/humaneval/test-00000-of-00001.parquet": {
+      "num_bytes": 83920,
+      "checksum": null
+    }
+  },
+  "download_size": 83920,
+  "features": {
+    "prompt": [
+      {
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "role": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      }
+    ],
+    "data_source": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "ability": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "apply_chat_template": {
+      "dtype": "bool",
+      "_type": "Value"
+    },
+    "reward_model": {
+      "ground_truth": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "style": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    },
+    "extra_info": {
+      "dataset": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "index": {
+        "dtype": "int64",
+        "_type": "Value"
+      },
+      "original_prompt": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "reference": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "split": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "task_id": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 278314,
+  "splits": {
+    "test": {
+      "name": "test",
+      "num_bytes": 194394,
+      "num_examples": 164,
+      "dataset_name": "humaneval"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

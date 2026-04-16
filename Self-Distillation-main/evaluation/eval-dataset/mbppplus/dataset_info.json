@@ -1,0 +1,94 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "mbppplus",
+  "dataset_size": 4841314,
+  "description": "",
+  "download_checksums": {
+    "/mnt/public/gpfs-jd/data/RL_Data/origin/code/mbppplus/test-00000-of-00001-d5781c9c51e02795.parquet": {
+      "num_bytes": 1129135,
+      "checksum": null
+    }
+  },
+  "download_size": 1129135,
+  "features": {
+    "prompt": [
+      {
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "role": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      }
+    ],
+    "data_source": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "ability": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "apply_chat_template": {
+      "dtype": "bool",
+      "_type": "Value"
+    },
+    "reward_model": {
+      "ground_truth": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "style": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    },
+    "extra_info": {
+      "dataset": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "index": {
+        "dtype": "int64",
+        "_type": "Value"
+      },
+      "original_prompt": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "reference": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "split": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "task_id": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 5970449,
+  "splits": {
+    "test": {
+      "name": "test",
+      "num_bytes": 4841314,
+      "num_examples": 378,
+      "dataset_name": "mbppplus"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

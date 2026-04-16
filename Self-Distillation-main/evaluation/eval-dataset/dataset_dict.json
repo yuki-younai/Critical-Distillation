@@ -1,0 +1,4 @@
+{"splits": ["aime24", "olympiad_bench", "amc23", "math500", "minerva", "gsm8k", "cmath", "aime25", 
+            "gpqa-d", "mmlu_pro", "supergpqa", "mmlu", "arc-c",
+            "humaneval", "humaneval_plus", "mbpp", "mbppplus", 
+            "tooluse"]}

@@ -1,0 +1,96 @@
+{
+  "builder_name": "json",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "json",
+  "dataset_size": 418828,
+  "description": "",
+  "download_checksums": {
+    "/data/szs/250010072/gwy/Agent-Distillation/Self-Distillation-main/data/tooluse_data/eval_data.json": {
+      "num_bytes": 441326,
+      "checksum": null
+    }
+  },
+  "download_size": 441326,
+  "features": {
+    "prompt": {
+      "feature": {
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "role": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      "_type": "List"
+    },
+    "data_source": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "ability": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "reward_model": {
+      "ground_truth": {
+        "feature": {
+          "Action": {
+            "dtype": "string",
+            "_type": "Value"
+          },
+          "Action_Input": {
+            "dtype": "string",
+            "_type": "Value"
+          }
+        },
+        "_type": "List"
+      },
+      "style": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    },
+    "extra_info": {
+      "index": {
+        "dtype": "int64",
+        "_type": "Value"
+      },
+      "original_prompt": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "prefix": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "reference": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "split": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 860154,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 418828,
+      "num_examples": 68,
+      "dataset_name": "json"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

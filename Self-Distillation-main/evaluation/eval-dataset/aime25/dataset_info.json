@@ -1,0 +1,87 @@
+{
+  "builder_name": "json",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "aime25",
+  "dataset_size": 14838,
+  "description": "",
+  "download_checksums": {
+    "/data3/gwy/Agent-RL/easy-agent-rl-new/data/data_origin/aime25/test.jsonl": {
+      "num_bytes": 15813,
+      "checksum": null
+    }
+  },
+  "download_size": 15813,
+  "features": {
+    "data_source": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "prompt": {
+      "feature": {
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "role": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      "_type": "List"
+    },
+    "ability": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "reward_model": {
+      "ground_truth": {
+        "dtype": "int64",
+        "_type": "Value"
+      },
+      "style": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    },
+    "extra_info": {
+      "index": {
+        "dtype": "int64",
+        "_type": "Value"
+      },
+      "original_prompt": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "prefix": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "reference": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "split": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 30651,
+  "splits": {
+    "test": {
+      "name": "test",
+      "num_bytes": 14838,
+      "num_examples": 30,
+      "dataset_name": "aime25"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
